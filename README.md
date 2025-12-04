@@ -1,3 +1,9 @@
+[styles.xml](https://github.com/user-attachments/files/23943276/styles.xml)
+[MainActivity.java](https://github.com/user-attachments/files/23943272/MainActivity.java)
+[AndroidManifest.xml](https://github.com/user-attachments/files/23943265/AndroidManifest.xml)
+[activity_main.xml](https://github.com/user-attachments/files/23943263/activity_main.xml)
+[HaliSensi (1).html](https://github.com/user-attachments/files/23943245/HaliSensi.1.html)
+[README.md.txt](https://github.com/user-attachments/files/23943240/README.md.txt)
 <!doctype html>
 <html lang="pt-BR">
 <head>
